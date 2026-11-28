@@ -73,3 +73,7 @@ The [Kubernetes API policy-validation workflow](.github/workflows/k8s-policies.y
 - **Observability & review:** Add structured redacted logging, metrics, threat modeling, Kubernetes integration tests and independent security review before any production use. Go unit tests and vet now run in [GitHub Actions](.github/workflows/go-ci.yml).
 
 This project demonstrates layered webhook controls and explicit analysis of where those controls **are not yet sufficient** for production financial services.
+
+## Verification evidence and troubleshooting
+
+See the [verification and runbook](docs/verification-and-runbook.md) for successful CI links, reviewed checks, limitations and diagnostic steps.
